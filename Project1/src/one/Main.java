@@ -8,11 +8,11 @@ public class Main {
 
         // Setup items
         Item[] items = {
-            new Item("Chicken Pie", 3.5f),
-            new Item("Ice Cream", 4f),
-            new Item("Nappies", 10f),
-            new Item("Biscuits", 3.8f)
-        };
+        	    new Item("Chicken Pie", 3.5f, true),
+        	    new Item("Ice Cream", 4f, true),
+        	    new Item("Nappies", 10f, false), // No VAT
+        	    new Item("Biscuits", 3.8f, true)
+        	};
 
         // Get Quantities
         for (Item item : items) {
